@@ -1,0 +1,115 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/global.css';
+
+const title = "Listen Now | Eat 'Em Up Detroit Tigers Podcast";
+const description = "Listen to Eat 'Em Up, the best Detroit Tigers podcast, on Apple Podcasts, Spotify, and more. Your weekly source for Detroit Tigers content, analysis, and hot takes.";
+---
+
+<BaseLayout title={title} description={description} canonicalPath="/listen/">
+
+  <section class="section">
+    <div class="container text-center">
+      <p class="text-primary" style="font-family: var(--font-heading); text-transform: uppercase; letter-spacing: 0.15em; font-weight: 700;">Listen to the Tigers Podcast</p>
+      <h1>Listen to the Detroit Tigers Podcast</h1>
+      <p class="mt-2 text-muted" style="max-width: 600px; margin: 1rem auto 0;">Choose your favorite podcast platform and subscribe. New episodes every week during the season.</p>
+    </div>
+  </section>
+
+  <!-- Platform Cards -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="grid-2">
+        <!-- Apple Podcasts -->
+        <a href="https://podcasts.apple.com/us/podcast/eat-em-up-a-detroit-tigers-podcast/id1087370521" class="card platform-card" target="_blank" rel="noopener noreferrer">
+          <div class="platform-icon apple">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor"><path d="M5.34 0A5.328 5.328 0 000 5.34v13.32A5.328 5.328 0 005.34 24h13.32A5.328 5.328 0 0024 18.66V5.34A5.328 5.328 0 0018.66 0zm6.525 2.568c2.336 0 4.448.902 6.056 2.587 1.224 1.272 1.912 2.619 2.264 4.392.12.6.12 2.06 0 2.7-.24 1.32-.744 2.46-1.536 3.48-.48.612-.54.696-.42.852.36.48.6 1.068.672 1.668.036.264.036.792 0 1.056-.168 1.272-1.092 2.34-2.376 2.748-.48.156-1.2.204-1.716.12-1.308-.204-2.388-1.272-2.652-2.616-.048-.252-.06-.492-.048-.852.024-.72.168-1.152.6-1.824.636-.984 1.704-1.62 2.868-1.716.444-.036.984.036 1.356.18l.204.084-.024-.504c-.12-2.088-.9-3.936-2.292-5.424-1.2-1.296-2.64-2.076-4.404-2.388-.528-.096-1.704-.096-2.244 0-1.776.312-3.24 1.104-4.428 2.388-1.32 1.428-2.1 3.18-2.28 5.076-.036.384-.036 1.14 0 1.488.084.816.252 1.476.528 2.112.18.42.252.54.528.924l.18.252-.048.312c-.06.396-.06.984 0 1.344.168.996.66 1.836 1.404 2.4.18.132.48.312.672.396l.348.156-.324-.024c-1.644-.12-3.24-.96-4.392-2.316-1.14-1.332-1.86-3.06-2.052-4.92-.048-.468-.048-1.596 0-2.064.18-1.752.816-3.384 1.872-4.788.516-.684 1.308-1.464 1.968-1.932 1.404-1.008 2.988-1.596 4.752-1.764.276-.024.972-.036 1.284-.012z"/></svg>
+          </div>
+          <h2>Apple Podcasts</h2>
+          <p class="text-muted mt-1">Listen and subscribe on Apple Podcasts</p>
+          <span class="platform-cta">Open in Apple Podcasts &rarr;</span>
+        </a>
+
+        <!-- Spotify -->
+        <a href="#" class="card platform-card" target="_blank" rel="noopener noreferrer">
+          <div class="platform-icon spotify">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+          </div>
+          <h2>Spotify</h2>
+          <p class="text-muted mt-1">Listen and subscribe on Spotify</p>
+          <span class="platform-cta">Open in Spotify &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Acast Embed Placeholder -->
+  <section class="section" style="background: var(--secondary-light);">
+    <div class="container">
+      <h2 class="text-center">Listen to the Latest Tigers Podcast Episode</h2>
+      <div class="card mt-4" style="min-height: 200px; display: flex; align-items: center; justify-content: center;">
+        <!--
+          ============================================
+          ACAST EMBED CODE GOES HERE
+          ============================================
+          Paste your Acast embed code (iframe or script tag)
+          inside this div, replacing this comment.
+
+          Example:
+          <iframe src="https://embed.acast.com/YOUR-SHOW-ID" width="100%" height="190" frameBorder="0"></iframe>
+          ============================================
+        -->
+        <p class="text-muted">Acast player embed will go here</p>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .platform-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 3rem 2rem;
+    transition: transform 0.2s, border-color 0.2s;
+    cursor: pointer;
+  }
+
+  .platform-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary);
+  }
+
+  .platform-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+  }
+
+  .platform-icon.apple {
+    background: linear-gradient(135deg, #9b59b6, #8e44ad);
+    color: white;
+  }
+
+  .platform-icon.spotify {
+    background: #1db954;
+    color: white;
+  }
+
+  .platform-cta {
+    display: inline-block;
+    margin-top: 1.5rem;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--primary);
+    font-size: 1rem;
+  }
+</style>

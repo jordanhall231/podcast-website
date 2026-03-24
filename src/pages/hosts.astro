@@ -1,0 +1,87 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/global.css';
+
+const title = "Meet the Hosts | Eat 'Em Up Detroit Tigers Podcast";
+const description = "Meet the hosts of Eat 'Em Up, the Detroit Tigers podcast. Two die-hard fans bringing you weekly Tigers analysis, hot takes, and Detroit sports podcast content.";
+---
+
+<BaseLayout title={title} description={description} canonicalPath="/hosts/">
+
+  <section class="section">
+    <div class="container text-center">
+      <p class="text-primary" style="font-family: var(--font-heading); text-transform: uppercase; letter-spacing: 0.15em; font-weight: 700;">Your Tigers Podcast Hosts</p>
+      <h1>Meet the Hosts of the Detroit Tigers Podcast</h1>
+      <p class="mt-2 text-muted" style="max-width: 600px; margin: 1rem auto 0;">The voices behind Eat 'Em Up — two die-hard Detroit Tigers fans who live and breathe the Old English D.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="grid-2">
+        <!-- Host 1 -->
+        <div class="card host-card">
+          <div class="placeholder-img host-photo">Host 1 Photo</div>
+          <h2 class="mt-3">Host Name One</h2>
+          <p class="text-primary host-role">Co-Host</p>
+          <p class="mt-2 text-muted">Placeholder bio for Host 1. A lifelong Detroit Tigers fan who has been following the team since childhood. Brings deep knowledge of Tigers history, stats, and player development to every episode of this Detroit Tigers podcast.</p>
+        </div>
+
+        <!-- Host 2 -->
+        <div class="card host-card">
+          <div class="placeholder-img host-photo">Host 2 Photo</div>
+          <h2 class="mt-3">Host Name Two</h2>
+          <p class="text-primary host-role">Co-Host</p>
+          <p class="mt-2 text-muted">Placeholder bio for Host 2. Born and raised in the Detroit area, this co-host brings the passion, hot takes, and unfiltered opinions that Tigers fans love. Never afraid to say what every Tigers fan is thinking.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Origin Story -->
+  <section class="section origin" style="background: var(--secondary-light);">
+    <div class="container">
+      <div class="origin-content">
+        <h2>How This Tigers Podcast Got Started</h2>
+        <p class="mt-3">Placeholder origin story. This is where you'll tell the story of how two Detroit Tigers fans decided to start a podcast. Maybe it started during a game at Comerica Park, or maybe it was born out of frustration with a rebuilding season — whatever the story, share it here.</p>
+        <p class="mt-2 text-muted">This section should capture the heart of why Eat 'Em Up exists and what makes your Detroit sports podcast different from the rest. Fans connect with authenticity, so make it personal.</p>
+        <h3 class="mt-4">Detroit Tigers Content, By Fans, For Fans</h3>
+        <p class="mt-2">Eat 'Em Up isn't corporate sports media. It's two fans with microphones who care about the Detroit Tigers as much as you do. That's what makes this the Tigers podcast you need in your feed.</p>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .host-card {
+    text-align: center;
+    padding: 2.5rem 2rem;
+  }
+
+  .host-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: 0 auto;
+    border: 3px solid var(--primary);
+  }
+
+  .host-role {
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+  }
+
+  .origin-content {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .origin-content p {
+    font-size: 1.05rem;
+    line-height: 1.75;
+  }
+</style>
